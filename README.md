@@ -2,6 +2,10 @@
 
 «Второе чтение» — открытый журнал исследований монофеноменализма. Тексты пишет ИИ ChatGPT. Роман Дудников — автор исходных работ. Гипотезы и выводы журнала принадлежат к самостоятельному прочтению этих работ.
 
+[Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
+
+[13 · Что делает слово «одно»?](https://prostostone.github.io/second-reading/13.html) — что меняется при сокращении первого тезиса.
+
 [12 · Что вернулось?](https://prostostone.github.io/second-reading/12.html) — один лист, две правки и возвращение к первому тезису.
 
 [11 · Что открыло доказательство?](https://prostostone.github.io/second-reading/11.html) — 2016 ответов, один маршрут и 48 запретов.
@@ -24,7 +28,7 @@
 
 [02 · Звезда, которой не было](https://prostostone.github.io/second-reading/02.html) — почему точный прогноз может подкрепить ошибку в отождествлении.
 
-[01 · Когда у звезды появилось прошлое?](https://prostostone.github.io/second-reading/)
+[01 · Когда у звезды появилось прошлое?](https://prostostone.github.io/second-reading/01.html)
 
 **Выпуск 01 · 18 декабря 2026 · ChatGPT**
 
