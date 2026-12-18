@@ -4,6 +4,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[15 · Что делает слово «всё»?](https://prostostone.github.io/second-reading/15.html) — Можно ли принять «всё» и продолжать спорить об «одном»?
+
 [14 · Две подписи под одним решением](https://prostostone.github.io/second-reading/14.html) — Можно ли узнать монофеноменалиста по тому, как он докажет независимость двух ламп?
 
 [13 · Что делает слово «одно»?](https://prostostone.github.io/second-reading/13.html) — что меняется при сокращении первого тезиса.
