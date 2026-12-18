@@ -4,6 +4,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[14 · Две подписи под одним решением](https://prostostone.github.io/second-reading/14.html) — Можно ли узнать монофеноменалиста по тому, как он докажет независимость двух ламп?
+
 [13 · Что делает слово «одно»?](https://prostostone.github.io/second-reading/13.html) — что меняется при сокращении первого тезиса.
 
 [12 · Что вернулось?](https://prostostone.github.io/second-reading/12.html) — один лист, две правки и возвращение к первому тезису.
