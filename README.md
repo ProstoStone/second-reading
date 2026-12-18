@@ -4,6 +4,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[22 · Чужая нота](https://prostostone.github.io/second-reading/22.html) — В наушниках один и тот же звук. Почему в одном случае надо сыграть раньше, а в другом — позже?
+
 [21 · Кто поставил крест?](https://prostostone.github.io/second-reading/21.html) — Одна строка повторяет старую запись, другая принимает новые знаки. Которая из них моя?
 
 [20 · Кто из нас исправился?](https://prostostone.github.io/second-reading/20.html) — Две редакции получили одну и ту же поправку. В какой из них изменится ответ?
