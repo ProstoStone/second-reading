@@ -4,6 +4,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[17 · Рояль у окна](https://prostostone.github.io/second-reading/17.html) — Два рассказа об одном рояле. Сколько раз его продали?
+
 [16 · Кто их разделил?](https://prostostone.github.io/second-reading/16.html) — Можно ли доказать, что сетей две, не задавая заранее границу между ними?
 
 [15 · Что делает слово «всё»?](https://prostostone.github.io/second-reading/15.html) — Можно ли принять «всё» и продолжать спорить об «одном»?
