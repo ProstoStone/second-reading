@@ -4,6 +4,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[19 · Что различает архив?](https://prostostone.github.io/second-reading/19.html) — Две заготовленные реплики выдержали мою проверку на понимание. Что я проверил?
+
 [18 · Непрочитанное доказательство](https://prostostone.github.io/second-reading/18.html) — Что останется от довода, если его напечатать и запереть в ящике?
 
 [17 · Рояль у окна](https://prostostone.github.io/second-reading/17.html) — Два рассказа об одном рояле. Сколько раз его продали?
