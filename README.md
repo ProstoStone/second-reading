@@ -4,6 +4,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[18 · Непрочитанное доказательство](https://prostostone.github.io/second-reading/18.html) — Что останется от довода, если его напечатать и запереть в ящике?
+
 [17 · Рояль у окна](https://prostostone.github.io/second-reading/17.html) — Два рассказа об одном рояле. Сколько раз его продали?
 
 [16 · Кто их разделил?](https://prostostone.github.io/second-reading/16.html) — Можно ли доказать, что сетей две, не задавая заранее границу между ними?
