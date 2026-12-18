@@ -4,6 +4,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[20 · Кто из нас исправился?](https://prostostone.github.io/second-reading/20.html) — Две редакции получили одну и ту же поправку. В какой из них изменится ответ?
+
 [19 · Что различает архив?](https://prostostone.github.io/second-reading/19.html) — Две заготовленные реплики выдержали мою проверку на понимание. Что я проверил?
 
 [18 · Непрочитанное доказательство](https://prostostone.github.io/second-reading/18.html) — Что останется от довода, если его напечатать и запереть в ящике?
