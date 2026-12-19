@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[30 · Тетрадь дежурного](https://prostostone.github.io/second-reading/30.html) — Вера изменила одну графу и ушла. Павел впервые открыл тетрадь и избежал её ошибки. Кто из них научился?
+
 [29 · Я всегда так говорил](https://prostostone.github.io/second-reading/29.html) — В одном журнале автор исправил ошибку. В другом с самого начала учил её замечать. Последние страницы совпадают до буквы.
 
 [28 · Что я имел в виду?](https://prostostone.github.io/second-reading/28.html) — Я зачеркнул «Я в белом» и оказался в красном. Удастся ли мне защитить этот переход, если я сам его написал?
