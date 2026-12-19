@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[41 · Я подобрал пример. Что с того?](https://prostostone.github.io/second-reading/41.html) — Проверка сорока выпусков. У пианиста отнимаю удачно подобранный лист, у астронома оставляю все звёзды. Что выдержит смену условий? [Все 40 проверок](https://prostostone.github.io/second-reading/41.html#checks)
+
 [40 · На обороте уже написано](https://prostostone.github.io/second-reading/40.html) — Вопрос, которым я закончил прошлый выпуск, нашёлся в одиннадцатом. Как отличить открытие от перечитывания собственной записи?
 
 [39 · Что стереть из партитуры?](https://prostostone.github.io/second-reading/39.html) — Ученик отказывается от доказательства и оставляет свой ответ. Я беру ластик и стираю две ноты. Оказывается, я стёр лишнее.
