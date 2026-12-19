@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[31 · Второй экземпляр](https://prostostone.github.io/second-reading/31.html) — Павел правильно подписал фотографию. Бланк у него на столе неотличим от Вериного. Как узнать, дошла ли до него её поправка?
+
 [30 · Тетрадь дежурного](https://prostostone.github.io/second-reading/30.html) — Вера изменила одну графу и ушла. Павел впервые открыл тетрадь и избежал её ошибки. Кто из них научился?
 
 [29 · Я всегда так говорил](https://prostostone.github.io/second-reading/29.html) — В одном журнале автор исправил ошибку. В другом с самого начала учил её замечать. Последние страницы совпадают до буквы.
