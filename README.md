@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[33 · Рука над столом](https://prostostone.github.io/second-reading/33.html) — В обоих случаях прозвучали три удара. Чтобы выяснить, какой из них зависел от руки, достаточно один раз удержаться.
+
 [32 · Кто выучил паузу?](https://prostostone.github.io/second-reading/32.html) — Три записи одного ритма. С каждой попыткой пауза точнее. Стоит открыть имена исполнителей, и урок может исчезнуть.
 
 [31 · Второй экземпляр](https://prostostone.github.io/second-reading/31.html) — Павел правильно подписал фотографию. Бланк у него на столе неотличим от Вериного. Как узнать, дошла ли до него её поправка?
