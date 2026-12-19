@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs><g id="card"><rect width="214" height="138" fill="#f3e7c7"/><path d="M17 18h180M17 120h180" stroke="#1b3741" stroke-width="2"/><text x="107" y="92" text-anchor="middle" fill="#b53f21" font-family="Georgia,serif" font-size="78">Yes</text></g></defs>
+<path fill="#183641" d="M0 0h640v420H0z"/>
+<g transform="rotate(-8 320 210)"><path d="M132 118H506l-17-16m17 16-17 16M510 301H132l17-16m-17 16 17 16" stroke="#e76036" stroke-width="7" fill="none"/>
+<use href="#card" x="49" y="64"/><path fill="#d95228" d="M342 202l124-95 124 95v150H342z"/><use href="#card" x="359" y="159"/><path fill="#eb7545" d="M342 202l124 85 124-85v150H342z"/><path fill="#b54021" d="M342 352l124-88 124 88z"/></g></svg>
