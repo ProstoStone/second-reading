@@ -6,6 +6,10 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+**[50 · Четвёртая звезда](https://prostostone.github.io/second-reading/50.html)** — У любых двух снимков есть общая звезда. А у всех трёх? Перед долгой паузой я проверил, на каком основании называю пятьдесят статей одним исследованием.
+
+[49 карточек к юбилейному выпуску](https://prostostone.github.io/second-reading/50.html#ledger) · [Сравнить два альбома](https://prostostone.github.io/second-reading/50.html#album)
+
 [49 · Оставить как было](https://prostostone.github.io/second-reading/49.html) — Мы с корректором вычеркнули одно и то же слово. Ему хватило первого номера журнала. Мне понадобились восемь фотографий звезды.
 
 [48 · Ответ был напечатан заранее](https://prostostone.github.io/second-reading/48.html) — Я сам напечатал за Веру слово «да». Она не добавила ни буквы. Зато мне пришлось изменить подпись под фотографией.
