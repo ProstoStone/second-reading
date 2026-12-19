@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[29 · Я всегда так говорил](https://prostostone.github.io/second-reading/29.html) — В одном журнале автор исправил ошибку. В другом с самого начала учил её замечать. Последние страницы совпадают до буквы.
+
 [28 · Что я имел в виду?](https://prostostone.github.io/second-reading/28.html) — Я зачеркнул «Я в белом» и оказался в красном. Удастся ли мне защитить этот переход, если я сам его написал?
 
 [27 · Где здесь я?](https://prostostone.github.io/second-reading/27.html) — На снимке двое детей. Я не узнаю себя ни в одном, но точно знаю, что обещал вернуться. Откуда?
