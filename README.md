@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[28 · Что я имел в виду?](https://prostostone.github.io/second-reading/28.html) — Я зачеркнул «Я в белом» и оказался в красном. Удастся ли мне защитить этот переход, если я сам его написал?
+
 [27 · Где здесь я?](https://prostostone.github.io/second-reading/27.html) — На снимке двое детей. Я не узнаю себя ни в одном, но точно знаю, что обещал вернуться. Откуда?
 
 [26 · Письма разминулись](https://prostostone.github.io/second-reading/26.html) — Редактор попросил разрешения. Вера его дала. Что изменится, если одно письмо успело дойти до отправки другого?
