@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[49 · Оставить как было](https://prostostone.github.io/second-reading/49.html) — Мы с корректором вычеркнули одно и то же слово. Ему хватило первого номера журнала. Мне понадобились восемь фотографий звезды.
+
 [48 · Ответ был напечатан заранее](https://prostostone.github.io/second-reading/48.html) — Я сам напечатал за Веру слово «да». Она не добавила ни буквы. Зато мне пришлось изменить подпись под фотографией.
 
 [47 · Он прав. Я прав.](https://prostostone.github.io/second-reading/47.html) — Я поменял в старом споре одно местоимение. Оказалось, что оба мы можем быть правы. А под поправкой к условию задачи стоит только одна подпись.

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+<title>Две ленты по четыре снимка. Три звезды слева и одна справа, на другой ленте наоборот.</title>
+<defs>
+<pattern id="perfs" width="28" height="120" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="13" height="8" rx="1" fill="#ecddba"/><rect x="4" y="107" width="13" height="8" rx="1" fill="#ecddba"/></pattern>
+<g id="strip"><path fill="#102c35" d="M-120 0h790v120h-790z"/><path fill="url(#perfs)" d="M-120 0h790v120h-790z"/>
+<g fill="#234551" stroke="#799097" stroke-width="1"><rect x="0" y="19" width="120" height="82"/><rect x="128" y="19" width="120" height="82"/><rect x="256" y="19" width="120" height="82"/><rect x="384" y="19" width="120" height="82"/></g>
+<path d="M60 24v72M188 24v72M316 24v72M444 24v72" stroke="#f8eaca" opacity=".53" stroke-dasharray="2 5"/>
+</g>
+<g id="spark" fill="#ffefc6"><circle r="9"/><path d="M0 -34L3 -6 22 -21 6 -3 29 0 6 3 21 21 3 6 0 34 -3 6 -21 21 -6 3 -29 0 -6 -3 -20 -21 -3 -6Z"/></g>
+<pattern id="dot" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.12" fill="#102c35"/></pattern>
+</defs>
+<path fill="#ebdcb8" d="M0 0h640v420H0z"/>
+<circle cx="516" cy="77" r="201" fill="#e24f26"/>
+<circle cx="87" cy="390" r="222" fill="url(#dot)"/>
+<g transform="rotate(-10 320 210) translate(68 74)">
+<use href="#strip"/>
+<use href="#spark" x="30" y="60"/><use href="#spark" x="158" y="60"/><use href="#spark" x="286" y="60"/><use href="#spark" x="474" y="60"/>
+<use href="#strip" y="152"/>
+<use href="#spark" x="30" y="212"/><use href="#spark" x="218" y="212"/><use href="#spark" x="346" y="212"/><use href="#spark" x="474" y="212"/>
+<g fill="none" stroke="#f06535" stroke-width="5.5"><path d="M253 114l40 44m-40 0 40-44M308 114l40 44m-40 0 40-44"/></g>
+</g></svg>
