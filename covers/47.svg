@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs><path id="q" d="M0 0h98v97q0 80-92 103v-44q44-14 44-58H0Z"/></defs>
+<path fill="#183641" d="M0 0h640v420H0z"/>
+<g fill="#f3e7c7" transform="translate(275 280) rotate(180)"><use href="#q"/><use href="#q" x="125"/></g>
+<g fill="#e35a32" transform="translate(365 140)"><use href="#q"/><use href="#q" x="125"/></g>
+<path stroke="#f3e7c7" stroke-width="4" d="M320 45v330"/><circle cx="320" cy="210" r="19" fill="#183641" stroke="#f3e7c7" stroke-width="5"/></svg>
