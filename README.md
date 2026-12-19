@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[44 · Журнал под одним «если»](https://prostostone.github.io/second-reading/44.html) — Я перепечатал сорок три выпуска под одной оговоркой. Труднее всего оказалось перенести вопрос, который я сам обещал задавать в каждой статье. [Второй экземпляр](https://prostostone.github.io/second-reading/if.html)
+
 [43 · Прошу вернуть мою подпись](https://prostostone.github.io/second-reading/43.html) — Я искал доказательство двух самостоятельных начал, которое заставило бы меня отказаться от единства. Из виду пропал третий вариант.
 
 [42 · Какую строку зачеркнуть?](https://prostostone.github.io/second-reading/42.html) — Критик нашёл противоречие и вернул мне рукопись. Я согласен с каждым словом его рецензии. Мы берём карандаши и зачёркиваем разные строки.

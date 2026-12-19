@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs><g id="book"><path fill="#f3e7c7" stroke="#1b3741" stroke-width="4" d="M0 0h214v288H0z"/>
+<path stroke="#233942" stroke-width="7" d="M26 37h75M26 67h99m8 0h54M26 83h47m8 0h95M26 99h88m9 0h64M26 115h52M26 172h93m9 0h58M26 188h59m9 0h87M26 204h118M26 252h162"/><path stroke="#233942" stroke-width="3" d="M9 0v288"/></g></defs>
+<path fill="#1b3741" d="M0 0h640v420H0z"/><g transform="translate(88 64)"><use href="#book"/><use href="#book" x="250"/>
+<path fill="#d95027" d="M-25 122h264v42H-25zM264-36h51v108l-25-18-26 18z"/><path fill="#f3e7c7" d="M26 139h112v7H26z"/><path fill="#d95027" d="M276 139h112v7H276z"/></g></svg>
