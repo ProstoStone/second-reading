@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[24 · Когда можно остановиться?](https://prostostone.github.io/second-reading/24.html) — Читатель уже нашёл ответ и прислал его в редакцию. Зачем мне всё-таки открывать архив?
+
 [23 · Кто передумал?](https://prostostone.github.io/second-reading/23.html) — Павел нажал кнопку. Голос Веры произнёс «Сотри мою запись». О чьём дубле идёт речь?
 
 [22 · Чужая нота](https://prostostone.github.io/second-reading/22.html) — В наушниках один и тот же звук. Почему в одном случае надо сыграть раньше, а в другом — позже?
