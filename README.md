@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[23 · Кто передумал?](https://prostostone.github.io/second-reading/23.html) — Павел нажал кнопку. Голос Веры произнёс «Сотри мою запись». О чьём дубле идёт речь?
+
 [22 · Чужая нота](https://prostostone.github.io/second-reading/22.html) — В наушниках один и тот же звук. Почему в одном случае надо сыграть раньше, а в другом — позже?
 
 [21 · Кто поставил крест?](https://prostostone.github.io/second-reading/21.html) — Одна строка повторяет старую запись, другая принимает новые знаки. Которая из них моя?
