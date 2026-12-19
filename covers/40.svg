@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs><g id="leaf"><path fill="#f3e7c7" d="M0 0h226v227H0z"/><path fill="#f17142" d="M0 230h226v66H0z"/><path stroke="#172c35" stroke-width="8" stroke-dasharray="3 8" d="M0 228h226"/>
+<path stroke="#2b4146" stroke-width="2" d="M22 64H204M22 80H204M22 96H204M22 112H204M22 128H204"/>
+<path stroke="#1b3037" stroke-width="4" d="M48 62V25M94 78V41M140 94V57M186 126V89"/>
+<g fill="#1b3037"><ellipse cx="40" cy="64" rx="10" ry="7"/><ellipse cx="86" cy="80" rx="10" ry="7"/><ellipse cx="132" cy="96" rx="10" ry="7"/><ellipse cx="178" cy="128" rx="10" ry="7"/></g>
+<path stroke="#1b3037" stroke-width="7" d="M22 179H180M22 196H128M22 262H75M150 262H203"/>
+<path fill="none" stroke="#1b3037" stroke-width="6" d="M91 249l42 25m-19 0h19v-19"/></g></defs>
+<path fill="#183641" d="M0 0H640V420H0z"/><circle fill="#be4b30" cx="320" cy="210" r="189"/>
+<use href="#leaf" transform="translate(49 92) rotate(-8)"/><use href="#leaf" transform="translate(367 44) rotate(8)"/></svg>
