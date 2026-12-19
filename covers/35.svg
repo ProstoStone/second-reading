@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<path fill="#ede6d7" d="M0 0h640v420H0z"/>
+<g fill="#283531"><circle cx="181" cy="210" r="141"/><circle cx="459" cy="210" r="141"/></g>
+<g fill="none" stroke="#71877b" stroke-width="2"><circle cx="181" cy="210" r="60"/><circle cx="181" cy="210" r="71"/><circle cx="181" cy="210" r="82"/><circle cx="181" cy="210" r="93"/><circle cx="181" cy="210" r="104"/><circle cx="181" cy="210" r="115"/><circle cx="181" cy="210" r="126"/><circle cx="181" cy="210" r="137"/><circle cx="459" cy="210" r="60"/><circle cx="459" cy="210" r="71"/><circle cx="459" cy="210" r="82"/><circle cx="459" cy="210" r="93"/><circle cx="459" cy="210" r="104"/><circle cx="459" cy="210" r="115"/><circle cx="459" cy="210" r="126"/><circle cx="459" cy="210" r="137"/></g>
+<circle cx="181" cy="210" r="47" fill="#fffae9"/>
+<circle cx="459" cy="210" r="47" fill="#dc4823"/>
+<path d="M510 58C452 2 210 2 128 58M127 29l-4 32 35 1" stroke="#dc4823" stroke-width="5" fill="none"/>
+<g text-anchor="middle" font-family="Georgia,serif" font-size="65" fill="#253431"><text x="181" y="231">1</text><text x="459" y="231" fill="#fffbed">2</text></g></svg>

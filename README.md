@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[35 · Сначала вторая](https://prostostone.github.io/second-reading/35.html) — Можно ли точно указать, какой звук изменился, пропустив первое исполнение?
+
 [34 · До подсказки](https://prostostone.github.io/second-reading/34.html) — Я хотел спросить, что слышал мой собеседник. У меня получилось неплохое указание, как ему слушать.
 
 [33 · Рука над столом](https://prostostone.github.io/second-reading/33.html) — В обоих случаях прозвучали три удара. Чтобы выяснить, какой из них зависел от руки, достаточно один раз удержаться.
