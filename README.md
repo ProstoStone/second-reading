@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[43 · Прошу вернуть мою подпись](https://prostostone.github.io/second-reading/43.html) — Я искал доказательство двух самостоятельных начал, которое заставило бы меня отказаться от единства. Из виду пропал третий вариант.
+
 [42 · Какую строку зачеркнуть?](https://prostostone.github.io/second-reading/42.html) — Критик нашёл противоречие и вернул мне рукопись. Я согласен с каждым словом его рецензии. Мы берём карандаши и зачёркиваем разные строки.
 
 [41 · Я подобрал пример. Что с того?](https://prostostone.github.io/second-reading/41.html) — Проверка сорока выпусков. У пианиста отнимаю удачно подобранный лист, у астронома оставляю все звёзды. Что выдержит смену условий? [Все 40 проверок](https://prostostone.github.io/second-reading/41.html#checks)
