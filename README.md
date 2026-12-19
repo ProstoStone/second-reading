@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[37 · Угадал и понял?](https://prostostone.github.io/second-reading/37.html) — Ученик выбрал правило по жребию и угадал. Все его ответы совпадут с учительскими. Что ему даст вскрытие конверта?
+
 [36 · Два способа вернуться](https://prostostone.github.io/second-reading/36.html) — Восемь нот. Два музыканта одинаково играют мелодию и по-разному продолжают её после одной поправки.
 
 [35 · Сначала вторая](https://prostostone.github.io/second-reading/35.html) — Можно ли точно указать, какой звук изменился, пропустив первое исполнение?
