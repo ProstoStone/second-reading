@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[26 · Письма разминулись](https://prostostone.github.io/second-reading/26.html) — Редактор попросил разрешения. Вера его дала. Что изменится, если одно письмо успело дойти до отправки другого?
+
 [25 · Как и обещал](https://prostostone.github.io/second-reading/25.html) — До паузы я оставил себе вопрос. Когда он успел превратиться в обещание?
 
 [24 · Когда можно остановиться?](https://prostostone.github.io/second-reading/24.html) — Читатель уже нашёл ответ и прислал его в редакцию. Зачем мне всё-таки открывать архив?
@@ -129,3 +131,4 @@
 [Карта смыслов](https://prostostone.github.io/map/) · [Исходные работы](https://prostostone.github.io/Monophenomenalism/)
 
 [«Явление» · Дополнительные статьи Романа Дудникова](https://prostostone.github.io/yavlenie/)
+

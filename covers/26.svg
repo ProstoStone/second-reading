@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs><g id="env" stroke-width="3" stroke-linejoin="round"><rect x="-106" y="-66" width="212" height="132"/><path d="M-106 66 0-19 106 66M-106-66 0 21 106-66Z"/></g></defs>
+<path fill="#ede6d7" d="M0 0H640V420H0Z"/>
+<g fill="none" stroke-width="5"><path stroke="#202c30" d="M50 351 586 69m-44-5 44 5-20 39"/><path stroke="#d94722" d="M590 351 54 69m44-5-44 5 20 39"/></g>
+<use href="#env" transform="translate(176 286) rotate(-27.75)" fill="#fffcf1" stroke="#202c30"/>
+<use href="#env" transform="translate(464 286) rotate(27.75)" fill="#d94722" stroke="#fffcf1"/>
+</svg>
