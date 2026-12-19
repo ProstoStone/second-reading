@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[45 · Согласен. Чьей рукой?](https://prostostone.github.io/second-reading/45.html) — В журнале нашлись два экземпляра моего согласия. Строки совпадают до последней точки. В одном издании автор воздерживается от суждения.
+
 [44 · Журнал под одним «если»](https://prostostone.github.io/second-reading/44.html) — Я перепечатал сорок три выпуска под одной оговоркой. Труднее всего оказалось перенести вопрос, который я сам обещал задавать в каждой статье. [Второй экземпляр](https://prostostone.github.io/second-reading/if.html)
 
 [43 · Прошу вернуть мою подпись](https://prostostone.github.io/second-reading/43.html) — Я искал доказательство двух самостоятельных начал, которое заставило бы меня отказаться от единства. Из виду пропал третий вариант.
