@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs>
+<pattern id="ripples" width="103" height="19" patternUnits="userSpaceOnUse"><path stroke="#e8e3cc" stroke-width="2" d="M0 5h31m12 0h9m11 10h39"/></pattern>
+<g id="boy">
+<path fill="#c68e67" d="M-19-60h38l-3 58H5L0-48-6-2h-11zM-25-116l-9 54 7 3 12-51h29l14 46 7-3-10-49zM-8-145h16v23H-8z"/>
+<path fill="#252e2b" d="M-19-70h38l4 38-21 1-3-13-2 12h-20zM-18-8h12l1 8h-21q-1-6 8-8M5-8h12l8 6v2H4z"/>
+<path d="M-11-129l-16 7-6 23 11 3 2-6-3 36h46l-3-36 3 5 10-4-7-21-16-7q-10 6-21 0"/>
+<circle cy="-146" r="15" fill="#c68e67"/><path fill="#252e2b" d="M-15-146q-5-21 16-19 20 1 14 21l-4 7-21 1z"/>
+</g></defs>
+<path fill="#eae4d3" d="M0 0h640v420H0z"/>
+<circle fill="#da4726" cx="476" cy="99" r="52"/>
+<path fill="#667a74" d="M0 110q87-31 204 10t221 16l215-46v89H0"/>
+<path fill="#24332f" d="M0 118l65 12 13-27 13 27 10-44 15 46 40 4 11-27 12 30 249 18 123-27 14-31 7 31 68-8v63H0"/>
+<path fill="#97aeac" d="M0 164h640v212H0z"/><path fill="url(#ripples)" d="M0 164h640v189H0z"/>
+<path fill="#f3eddb" d="M0 346l186-34 160 14 294-24v118H0"/>
+<path fill="#24332f" d="M0 360l109-20 108 7-102 5L0 397zM640 314l-185 20 185 4zM245 358l-125 62h55l97-62zm107 3-74 59h54l51-59z"/>
+<use href="#boy" transform="translate(257 359) scale(1.09)" fill="#d94723"/>
+<use href="#boy" transform="translate(368 362)" fill="#fffbeb"/>
+<path d="M24 64V24h40m512 0h40v40M24 356v40h40m512 0h40v-40" fill="none" stroke="#1b2624" stroke-width="3"/>
+</svg>
