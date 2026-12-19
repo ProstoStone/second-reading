@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs><g id="sheet"><path fill="#f3e8cd" d="M0 0h226v302H0z"/>
+<path stroke="#203639" stroke-width="9" d="M26 55h45m10 0h103M26 76h95m10 0h64M26 97h62m10 0h44M26 171h81m10 0h79M26 192h49m10 0h111M26 213h93m10 0h51M26 234h68"/>
+<path fill="#c4b897" d="M182 302v-44h44z"/><path fill="#153d43" d="M182 302l44-44v44z"/></g></defs>
+<path fill="#153d43" d="M0 0h640v420H0z"/>
+<g transform="translate(43 85) rotate(-8)"><use href="#sheet"/><path fill="none" stroke="#dc4627" stroke-width="9" d="M9 233L217 155M12 159l195 88"/></g>
+<g transform="translate(372 42) rotate(8)"><use href="#sheet"/><path fill="none" stroke="#dc4627" stroke-width="9" d="M7 111L211 40M9 36l199 76"/></g></svg>
