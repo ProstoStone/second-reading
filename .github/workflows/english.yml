@@ -1,0 +1,28 @@
+name: Translate the archive
+on:
+  push:
+    branches: [english-draft]
+    paths: ['translate.py', '.github/workflows/english.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.53.3 sentencepiece sacremoses ctranslate2==4.6.0 lxml
+          ct2-transformers-converter --model Helsinki-NLP/opus-mt-ru-en --output_dir model --quantization int8
+          python translate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: translations
+          path: english.json
