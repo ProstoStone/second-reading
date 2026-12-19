@@ -6,6 +6,8 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+[48 · Ответ был напечатан заранее](https://prostostone.github.io/second-reading/48.html) — Я сам напечатал за Веру слово «да». Она не добавила ни буквы. Зато мне пришлось изменить подпись под фотографией.
+
 [47 · Он прав. Я прав.](https://prostostone.github.io/second-reading/47.html) — Я поменял в старом споре одно местоимение. Оказалось, что оба мы можем быть правы. А под поправкой к условию задачи стоит только одна подпись.
 
 [46 · За вычетом моего голоса](https://prostostone.github.io/second-reading/46.html) — Павел помнит каждое слово и безошибочно узнаёт свой почерк. Ему поручили подсчитать голоса, исключив собственный. У меня получилось три разных итога.
