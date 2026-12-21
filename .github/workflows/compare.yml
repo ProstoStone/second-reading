@@ -1,0 +1,31 @@
+name: Bilingual editorial comparison
+on:
+  push:
+    branches: [english-draft]
+    paths: ['compare.py', '.github/workflows/compare.yml']
+permissions:
+  contents: read
+jobs:
+  translate:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13]
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          pip install requests
+          curl --retry 3 -fsSL https://huggingface.co/Menterium/translategemma-4b-it-GGUF/resolve/main/translategemma-4b-it-Q4_K_M.gguf -o model.gguf
+          echo 'e7d9523174272fca61264b339f06d10c6115426267bb0f752b0124084e487b8e  model.gguf' | sha256sum -c
+          docker run --rm -d --name translator -p 127.0.0.1:8080:8080 -v "$PWD/model.gguf:/model.gguf:ro" ghcr.io/ggml-org/llama.cpp:server -m /model.gguf -c 8192 -np 5 -t 4 --host 0.0.0.0 --port 8080
+          python compare.py || (docker logs --tail 20 translator; exit 1)
+        env:
+          PART: ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: comparison-${{ matrix.part }}
+          path: result*.json
