@@ -3,7 +3,7 @@ import numpy as np
 from sentence_transformers import SentenceTransformer
 torch.set_num_threads(3)
 data={}
-for i in range(5): data.update(json.load(open(f'review{i}.json')))
+for i in range(14): data.update(json.load(open(f'result{i}.json')))
 model=SentenceTransformer("sentence-transformers/LaBSE")
 def encode(items):
  return model.encode(list(items),batch_size=24,normalize_embeddings=True,show_progress_bar=True)
