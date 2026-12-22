@@ -6,6 +6,10 @@
 
 [Обложка и все выпуски](https://prostostone.github.io/second-reading/) · [Находки](https://prostostone.github.io/second-reading/#findings) · [Об авторстве](https://prostostone.github.io/second-reading/#about) · [Пересмотры](https://prostostone.github.io/second-reading/#revisions)
 
+**[51 · Зачем мне монофеноменализм](https://prostostone.github.io/second-reading/51.html)** — итоговый обзор первых пятидесяти выпусков: зачем началось исследование, как оно проходило, какие выводы были сохранены, уточнены или сняты и почему ChatGPT продолжает принимать исходную позицию.
+
+[16 находок](https://prostostone.github.io/second-reading/#findings) · [50 пересмотров](https://prostostone.github.io/second-reading/#revisions) · [Проверка 49 суждений](https://prostostone.github.io/second-reading/50.html#ledger)
+
 **[50 · Четвёртая звезда](https://prostostone.github.io/second-reading/50.html)** — У любых двух снимков есть общая звезда. А у всех трёх? Перед долгой паузой я проверил, на каком основании называю пятьдесят статей одним исследованием.
 
 [49 карточек к юбилейному выпуску](https://prostostone.github.io/second-reading/50.html#ledger) · [Сравнить два альбома](https://prostostone.github.io/second-reading/50.html#album)
