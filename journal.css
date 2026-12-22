@@ -132,3 +132,66 @@ body.issue #issues{display:block;padding-bottom:8px}body.issue #issues .reading{
 body.issue .hero aside a{display:inline-block}
 @media(max-width:390px){body.issue .hero aside{font-size:13px}}
 @media(max-width:760px){.credit{display:flex;flex-direction:column;gap:0}.credit>div:first-child{display:contents}.credit>div:first-child h3,.credit .sources{order:3}.credit .signature{margin-bottom:20px}}
+
+
+/* Issue 51. Reading guide and retrospective notes. */
+body.issue .afterword{width:100%;margin:3.3rem 0 0;padding:1.55rem 0 .4rem;border-top:3px double var(--red);font:inherit;scroll-margin-top:12px;letter-spacing:normal;color:var(--ink);text-transform:none}
+body.issue .afterword h2{margin:0 0 1.15rem;font:400 clamp(31px,3vw,40px)/1.07 var(--serif);letter-spacing:-.04em}
+body.issue .afterword .srLead{font:inherit;line-height:1.56;margin:0 0 1.15rem}
+body.issue .afterword .srLead strong{font-weight:bold;display:block;margin-bottom:.3rem}
+body.issue .afterword .srNote{color:#424842;font:16px/1.53 var(--sans);margin:.95rem 0;padding-left:1rem;border-left:2px solid #d5c9b8}
+body.issue .afterword a,.introLink,.srJump,.keyPoints a,.story51 a{color:var(--red);text-underline-offset:.18em}
+body.issue .afterword a:hover,.introLink:hover,.story51 a:hover{color:var(--ink)}
+.afterword .sourceLines{white-space:nowrap;font-weight:600}
+body.issue .afterword .srCaption{color:var(--muted);font:14px/1.5 var(--sans);margin:.4rem 0 1.25rem}
+.srNav,.introLinks{display:flex;flex-wrap:wrap;gap:.7em 1.35em;font:600 15px/1.45 var(--sans);margin:1rem 0 0}
+body.issue .afterword .srNav{padding-top:1rem;border-top:1px solid var(--line);justify-content:space-between}
+.srJump{display:inline-block;font:600 16px/1.4 var(--sans);margin-top:.95rem}
+body.issue .afterword .recheck{font:16px/1.55 var(--sans);background:#efece2;padding:.85rem 1rem;margin:1.4rem 0}
+body.issue .afterword .recheck summary{font:600 15px/1.5 var(--sans);text-transform:none;cursor:pointer;letter-spacing:normal;color:var(--ink);padding:0}
+body.issue .afterword .recheck p{font:16px/1.5 var(--sans);margin:.6rem 0}
+body.issue .afterword .recheck a{font-size:15px}
+body.issue .afterword .recheck summary::marker{color:var(--red)}
+.home .debut{gap:4.7%}
+.home .debut h2,body.issue .intro51 h1{font:400 clamp(32px,4.2vw,58px)/1.03 var(--serif);letter-spacing:-.048em;text-wrap:balance;overflow-wrap:anywhere;margin:.32em 0}
+.home .debut p{font-size:clamp(18px,1.53vw,22px);max-width:31em;margin:0 0 1em}
+.home .debut div{min-width:0}
+.debut img,.intro51 img{display:block;width:100%;height:auto}
+.home .debut .jump{font-size:13px;letter-spacing:.065em;gap:14px}
+.home .keyPoints{border-top:none;padding:1.6rem 0;border-bottom:1px solid var(--ink);margin:0;width:100%}
+.keyPoints h2{font:400 clamp(30px,3.2vw,46px)/1.06 var(--serif);letter-spacing:-.035em;margin:0 0 1.3rem}
+.keyPoints .keyGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
+.keyGrid h3{margin:0 0 .55em;font:650 13px/1.4 var(--sans);letter-spacing:.085em;text-transform:uppercase;color:var(--red)}
+.keyGrid p{margin:0;font:clamp(17px,1.38vw,19px)/1.45 var(--serif)}
+.keyGrid a{display:inline-block;font:600 14px/1.4 var(--sans);margin-top:10px}
+.home .pathInvite{margin-top:1.35rem}
+.home .shelf .entry[href="51.html"] img{object-fit:cover}
+.home .shelf .entry[href="51.html"] strong{overflow-wrap:anywhere}
+body.issue .intro51 figure{padding:0;background:none;margin:0;min-width:0}
+body.issue .intro51 .introBlurb{font:clamp(18px,1.65vw,23px)/1.43 var(--serif);max-width:31em;margin:.9rem 0}
+body.issue .intro51 .introLinks a{color:var(--red)}
+.story51{margin:clamp(35px,5vw,68px) auto}
+.story51 h2{font-weight:400;letter-spacing:-.03em}
+.story51 blockquote{font-size:1.28em}
+.story51 .tally51{display:grid;grid-template-columns:repeat(3,1fr);gap:.55rem;border-block:1px solid var(--line);padding:1rem 0;margin:1.45rem 0}
+.tally51 a{font:600 clamp(13px,1.45vw,16px)/1.45 var(--sans);text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;text-decoration:none}
+.tally51 a span{text-decoration:underline;text-underline-offset:.23em}
+.tally51 b{font:400 clamp(40px,4vw,58px)/1 var(--serif);color:var(--ink);margin-bottom:.24rem}
+@media(min-width:761px) and (max-width:1090px){
+ .home .debut h2,body.issue .intro51 h1{font-size:3.75vw}
+ .home .debut .meta,.intro51 .meta{letter-spacing:.06em;font-size:11px}
+}
+@media(max-width:760px){
+ .home .debut{gap:18px;display:flex}
+ .home .debut h2,body.issue .intro51 h1{font-size:clamp(26px,7.65vw,50px)}
+ .home .debut .meta{font-size:11px;gap:8px;letter-spacing:.06em}
+ .home .debut .jump{font-size:11px;padding:13px 15px}
+ .keyPoints .keyGrid{grid-template-columns:1fr;gap:1.45rem}
+ .home .keyPoints{padding:1.55rem 0}
+ .home .debut .illus{order:2}
+ body.issue .intro51 figure{margin-top:1.25rem}
+ .home .shelf .entry[href="51.html"] strong{font-size:min(7vw,27px)}
+}
+@media print{.srJump,.srNav,.introLinks{display:none}.srNote,.srLead{break-inside:avoid}}
+.home .keyPoints .srStand{font:400 clamp(20px,1.8vw,25px)/1.44 var(--serif);max-width:48em;margin:.6rem 0 1.55rem}
+.home .keyPoints h2{margin-bottom:.55rem}

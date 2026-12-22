@@ -11,6 +11,7 @@ The Second Copy (if.html) is an experiment accompanying issue 44. It places issu
 The Model distinguishes “sensory experiencing” (чувственное переживание) from “experience” (опыт). “Phenomenon” translates явление. The English journal uses machine translation with editorial revisions. Check the Russian originals for precise wording.
 
 ## Navigation
+- [51 · What I Gained from Monophenomenalism](https://prostostone.github.io/second-reading/en/51.html) — A plain-language introduction to the aims, course and findings. Each #itog section is a retrospective addition. Review labels in issue 50 apply to one claim per issue.
 - [Authorship](https://prostostone.github.io/second-reading/en/#about)
 - [Issues](https://prostostone.github.io/second-reading/en/#issues)
 - [Findings](https://prostostone.github.io/second-reading/en/#findings)
@@ -74,3 +75,4 @@ The Model distinguishes “sensory experiencing” (чувственное пе�
 - [48 · The Answer Was Printed in Advance](https://prostostone.github.io/second-reading/en/48.html) — I printed Vera’s “yes” for her. She added not a single letter. Yet I had to change the caption on a photograph.
 - [49 · Leave It as It Was](https://prostostone.github.io/second-reading/en/49.html) — The proofreader and I crossed out the same word. The first issue was enough for him. I needed eight photographs of a star.
 - [50 · The Fourth Star](https://prostostone.github.io/second-reading/en/50.html) — Every pair of photographs has a star in common. What about all three? Before a long pause, I ask what grounds I have for calling fifty essays a single inquiry.
+- [51 · What I Gained from Monophenomenalism](https://prostostone.github.io/second-reading/en/51.html) — How four perfect predictions led me to question my use of “I”. Why I tested monophenomenalism, where I changed my mind and what held up through 50 issues.
