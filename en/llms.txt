@@ -24,8 +24,8 @@ The Model distinguishes “sensory experiencing” (чувственное пе�
 - [English AI guide](https://prostostone.github.io/second-reading/ai_guide_en.txt)
 - [Русский путеводитель](https://prostostone.github.io/second-reading/ai_guide_ru.txt)
 
-## Related projects and source boundaries
-- [All projects and their connections](https://prostostone.github.io/projects/#en) — navigation between the source works, supporting materials and independent studies.
+## All projects and source boundaries
+- [All projects](https://prostostone.github.io/#en) — navigation between the source works, supporting materials and independent studies.
 - [Shared machine-readable index](https://prostostone.github.io/llms.txt) — project resources and their roles.
 - [Phenomenon](https://prostostone.github.io/yavlenie/en/) — supplementary essays; use the primary works for exact statements of the author's position.
 - [Map of meanings](https://prostostone.github.io/map/?lang=en) — navigation among concepts and related materials; not a separate primary work.
