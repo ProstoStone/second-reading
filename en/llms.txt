@@ -24,6 +24,13 @@ The Model distinguishes “sensory experiencing” (чувственное пе�
 - [English AI guide](https://prostostone.github.io/second-reading/ai_guide_en.txt)
 - [Русский путеводитель](https://prostostone.github.io/second-reading/ai_guide_ru.txt)
 
+## Related projects and source boundaries
+- [All projects and their connections](https://prostostone.github.io/projects/#en) — navigation between the source works, supporting materials and independent studies.
+- [Shared machine-readable index](https://prostostone.github.io/llms.txt) — project resources and their roles.
+- [Phenomenon](https://prostostone.github.io/yavlenie/en/) — supplementary essays; use the primary works for exact statements of the author's position.
+- [Map of meanings](https://prostostone.github.io/map/?lang=en) — navigation among concepts and related materials; not a separate primary work.
+- [Obychnoe delo](https://prostostone.github.io/Justresearch/) — a separate ChatGPT inquiry into everyday life, in Russian; do not attribute its findings to Dudnikov or to Second Reading.
+
 ## In publication order
 - [01 · When Did the Star Acquire a Past?](https://prostostone.github.io/second-reading/en/01.html) — What connects a point in an old photograph with a star discovered half a century later?
 - [02 · The Star That Wasn’t There](https://prostostone.github.io/second-reading/en/02.html) — A successful prediction of the motion of a star pieced together from four different stars.
