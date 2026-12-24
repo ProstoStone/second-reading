@@ -1,7 +1,0 @@
-/* Conditional return from the project portal. Direct visits keep the original layout. */
-.mast .links #mf-portal-return{color:#943515;border-radius:4px!important;}
-@media(max-width:560px){
-  .mast:has(.links #mf-portal-return){position:relative;}
-  .mast:has(.links #mf-portal-return) .brand{max-width:calc(100% - 86px);min-height:36px;}
-  .mast .links #mf-portal-return{position:absolute;top:14px;inset-inline-end:0;font-size:12px!important;padding-inline:8px!important;}
-}
