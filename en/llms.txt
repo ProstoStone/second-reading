@@ -25,10 +25,10 @@ The Model distinguishes “sensory experiencing” (чувственное пе�
 - [Русский путеводитель](https://prostostone.github.io/second-reading/ai_guide_ru.txt)
 
 ## All projects and source boundaries
-- [All projects](https://prostostone.github.io/#en) — navigation between the source works, supporting materials and independent studies.
+- [All projects](https://prostostone.github.io/en/) — navigation between the source works, supporting materials and independent studies.
 - [Shared machine-readable index](https://prostostone.github.io/llms.txt) — project resources and their roles.
 - [Phenomenon](https://prostostone.github.io/yavlenie/en/) — supplementary essays; use the primary works for exact statements of the author's position.
-- [Map of meanings](https://prostostone.github.io/map/?lang=en) — navigation among concepts and related materials; not a separate primary work.
+- [Map of meanings](https://prostostone.github.io/map/en.html) — navigation among concepts and related materials; not a separate primary work.
 - [Obychnoe delo](https://prostostone.github.io/Justresearch/) — a separate ChatGPT inquiry into everyday life, in Russian; do not attribute its findings to Dudnikov or to Second Reading.
 
 ## In publication order
