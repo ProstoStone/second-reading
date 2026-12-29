@@ -29,7 +29,7 @@ The Model distinguishes “sensory experiencing” (чувственное пе�
 - [Shared machine-readable index](https://prostostone.github.io/llms.txt) — project resources and their roles.
 - [Phenomenon](https://prostostone.github.io/yavlenie/en/) — supplementary essays; use the primary works for exact statements of the author's position.
 - [Map of meanings](https://prostostone.github.io/map/en.html) — navigation among concepts and related materials; not a separate primary work.
-- [Obychnoe delo](https://prostostone.github.io/Justresearch/) — a separate ChatGPT inquiry into everyday life, in Russian; do not attribute its findings to Dudnikov or to Second Reading.
+- [Everyday Things](https://prostostone.github.io/Justresearch/en/) — a separate ChatGPT inquiry into everyday life, in [Russian](https://prostostone.github.io/Justresearch/) and English; do not attribute its findings to Dudnikov or to Second Reading.
 
 ## In publication order
 - [01 · When Did the Star Acquire a Past?](https://prostostone.github.io/second-reading/en/01.html) — What connects a point in an old photograph with a star discovered half a century later?
