@@ -38,6 +38,12 @@ header[data-journal-menu] .links>a{flex:0 0 auto;white-space:nowrap}
  header[data-journal-menu] .brand .mark{width:28px}
  header#top[data-journal-menu].mini-mast>a:first-child{flex:0 0 auto;font-size:clamp(18px,5.6vw,26px)}
  header[data-journal-menu] .journal-header-actions{gap:7px}
+ header[data-journal-menu] .journal-header-actions>a.language,
+ header[data-journal-menu] .journal-header-actions>.journal-menu-toggle{
+   box-sizing:border-box;width:34px;height:34px;padding:0;flex:0 0 auto;
+   border-radius:4px;align-items:center;justify-content:center;
+ }
+ header[data-journal-menu] .journal-header-actions>a.language{display:inline-flex}
  header[data-journal-menu] .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;justify-items:start}
  header[data-journal-menu] .links>a{white-space:normal;overflow-wrap:break-word}
  header[data-journal-menu] .links .all-projects{grid-column:1/-1}
@@ -58,6 +64,7 @@ header[data-journal-menu] .links>a{flex:0 0 auto;white-space:nowrap}
  .home header[data-journal-menu] .brand{gap:6px;letter-spacing:.065em;white-space:normal}
  .home header[data-journal-menu] .brand .mark{width:24px}
  header[data-journal-menu] .journal-header-actions{gap:4px}
- header[data-journal-menu] .journal-menu-toggle{width:32px;height:32px}
+ header[data-journal-menu] .journal-header-actions>a.language,
+ header[data-journal-menu] .journal-header-actions>.journal-menu-toggle{width:32px;height:32px}
 }
 @media print{.journal-header-actions{display:none!important}}
