@@ -288,19 +288,52 @@ draw();
   root.querySelector('#amount').textContent='Показано '+visible().length+' из '+cards.length;
   sync();
  }
- filters.forEach(b=>b.onclick=()=>filter(b.dataset.filter));
+ const reviewKeys=['','keep','refine','withdraw'];
+ const languageLink=document.querySelector('a.language');
+ const languagePath=languageLink.getAttribute('href');
+ const cardAt=url=>cards.find(c=>url.hash==='#'+c.id);
+ function replaceURL(url){
+  if(url.href!==location.href)history.replaceState(history.state,'',url.href);
+ }
+ function syncLanguage(){
+  const url=new URL(location.href);
+  const target=new URL(languagePath,url);
+  target.search=url.search;
+  target.hash=url.hash&&document.getElementById(url.hash.slice(1))?url.hash:'';
+  languageLink.href=target.href;
+ }
+ function choose(index){
+  const url=new URL(location.href), name=filters[index].dataset.filter;
+  filter(name);
+  if(reviewKeys[index])url.searchParams.set('review',reviewKeys[index]);
+  else url.searchParams.delete('review');
+  const card=cardAt(url);
+  if(!card||card.hidden)url.hash='ledger';
+  replaceURL(url);syncLanguage();
+ }
+ filters.forEach((b,i)=>b.onclick=()=>choose(i));
  toggle.onclick=()=>{const show=!visible().every(c=>c.open);visible().forEach(c=>c.open=show);sync()};
  cards.forEach(c=>c.addEventListener('toggle',sync));
  function follow(){
-  const card=document.getElementById(location.hash.slice(1));
-  if(!card||!card.classList.contains('logCard'))return;
-  if(card.hidden)filter('');
-  card.open=true;card.scrollIntoView();
+  const url=new URL(location.href);
+  const selection=reviewKeys.indexOf(url.searchParams.get('review')||'');
+  filter(filters[Math.max(0,selection)].dataset.filter);
+  const card=cardAt(url);
+  if(card){
+   if(card.hidden){
+    filter('');
+    url.searchParams.delete('review');
+    replaceURL(url);
+   }
+   card.open=true;card.scrollIntoView();
+  }
+  syncLanguage();
  }
  let saved;
  addEventListener('beforeprint',()=>{saved=cards.map(c=>[c.open,c.hidden]);for(const c of cards){c.hidden=false;c.open=true}});
  addEventListener('afterprint',()=>{if(saved)cards.forEach((c,i)=>{[c.open,c.hidden]=saved[i]})});
- addEventListener('hashchange',follow);const selection=['keep','refine','withdraw'].indexOf(new URLSearchParams(location.search).get('review'));
- filter(selection===-1?'':filters[selection+1].dataset.filter);follow();
+ addEventListener('hashchange',follow);
+ addEventListener('popstate',follow);
+ follow();
 })();
 </script></body></html>
