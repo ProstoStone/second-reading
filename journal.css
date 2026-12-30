@@ -195,3 +195,18 @@ body.issue .intro51 .introLinks a{color:var(--red)}
 @media print{.srJump,.srNav,.introLinks{display:none}.srNote,.srLead{break-inside:avoid}}
 .home .keyPoints .srStand{font:400 clamp(20px,1.8vw,25px)/1.44 var(--serif);max-width:48em;margin:.6rem 0 1.55rem}
 .home .keyPoints h2{margin-bottom:.55rem}
+
+
+/* Shared journal header: keep the brand separate from navigation on narrow screens. */
+header.mast{flex-wrap:wrap}
+header.mast .brand{flex:0 0 auto;max-width:100%;white-space:nowrap}
+header.mast .links{min-width:0;flex-wrap:wrap;justify-content:flex-end;gap:9px clamp(12px,2.2vw,32px)}
+header.mast .links>a{flex:0 0 auto;white-space:nowrap}
+@media(max-width:920px){
+ header.mast .links{flex:1 0 100%;width:100%;justify-content:space-between;gap:8px 12px}
+}
+@media(max-width:560px){
+ header.mast .links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px;align-items:center}
+ header.mast .links>a{white-space:normal;overflow-wrap:break-word}
+ header.mast .links>a.language{justify-self:end;white-space:nowrap}
+}
