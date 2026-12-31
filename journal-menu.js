@@ -19,7 +19,14 @@
       header.dataset.menuOpen = String(open);
       button.setAttribute('aria-expanded', String(open));
     }
-    button.addEventListener('click', () => setOpen(header.dataset.menuOpen !== 'true'));
+    button.addEventListener('click', event => {
+      setOpen(header.dataset.menuOpen !== 'true');
+      // Keyboard activation starts at the menu links, which precede the toggle in the DOM.
+      if (event.detail === 0 && header.dataset.menuOpen === 'true') {
+        const firstLink = nav.querySelector('a[href]');
+        if (firstLink) firstLink.focus();
+      }
+    });
     nav.addEventListener('click', event => {
       if (event.target.closest('a')) setOpen(false);
     });
