@@ -1,8 +1,4 @@
 (() => {
-  // Shared consent-gated analytics; no vendor request before consent.
-  if(location.origin==='https://prostostone.github.io'&&!window.ecosystemAnalytics&&!document.getElementById('mf-ecosystem-analytics-loader')){
-    const analytics=document.createElement('script');analytics.id='mf-ecosystem-analytics-loader';analytics.src='/assets/ecosystem-analytics.js';analytics.async=true;document.head.appendChild(analytics);
-  }
   const viewport = window.matchMedia('(max-width: 560px)');
   document.querySelectorAll('header[data-journal-menu]').forEach(header => {
     const actions = header.querySelector('.journal-header-actions');
